@@ -1,5 +1,4 @@
-import './App.css';
-import { Canvas } from '@react-three/fiber'
+import { Canvas } from '@react-three/fiber';
 import Scene from './components/Scene';
 import { ViewProvider } from './context/View';
 import { CameraProvider } from './context/Camera';
@@ -19,7 +18,7 @@ function App() {
         </ViewProvider>
       </Suspense>
     </main>
-  )
+  );
 }
 
-export default App
+export default App;
